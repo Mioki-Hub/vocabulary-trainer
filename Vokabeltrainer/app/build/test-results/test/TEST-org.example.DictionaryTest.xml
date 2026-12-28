@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.example.DictionaryTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-06-10T14:56:57.118Z" hostname="LAPTOP-VLST3Q09" time="0.046">
+  <properties/>
+  <testcase name="testSpeicherLadenLeereDatei()" classname="org.example.DictionaryTest" time="0.011"/>
+  <testcase name="testSpeichernLaden()" classname="org.example.DictionaryTest" time="0.001"/>
+  <testcase name="testHinzufuegen()" classname="org.example.DictionaryTest" time="0.007"/>
+  <testcase name="testHinzufuegenDoppelt()" classname="org.example.DictionaryTest" time="0.004"/>
+  <testcase name="testLoeschenDeutsch()" classname="org.example.DictionaryTest" time="0.003"/>
+  <testcase name="testLoeschenEnglisch()" classname="org.example.DictionaryTest" time="0.002"/>
+  <testcase name="testLoeschenNichtVorhanden()" classname="org.example.DictionaryTest" time="0.001"/>
+  <testcase name="testSpeicherLadenUngeultigeDatei()" classname="org.example.DictionaryTest" time="0.002"/>
+  <testcase name="testGetWoerter()" classname="org.example.DictionaryTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

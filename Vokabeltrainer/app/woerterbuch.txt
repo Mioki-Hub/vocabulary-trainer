@@ -1,0 +1,9 @@
+Auto;Car
+Bild;Picture
+Gurke;Cucumber
+Hallo;Hello
+Banane;Banana
+Apfel;Apple
+Tomate;Tomato
+Milch;Milk
+Kirsche;Cherry
